@@ -1,0 +1,15 @@
+[project]
+name = "ai-app-compiler-backend"
+version = "0.1.0"
+description = "Backend for AI App Compiler"
+dependencies = [
+  "fastapi>=0.109.0",
+  "uvicorn[standard]>=0.24.0",
+  "pydantic>=2.8.0",
+  "python-dotenv>=1.0.0",
+  "openai>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=65.0.0", "wheel"]
+build-backend = "setuptools.build_meta"

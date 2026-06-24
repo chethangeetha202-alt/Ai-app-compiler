@@ -1,0 +1,14 @@
+{
+  "edge": [
+    "Build a system for sales and HR with conflicting admin/user permissions and no clear product type.",
+    "Create an app with login and dashboard but no feature list, just say payment and inventory together.",
+    "Design a healthcare platform where only billing is specified, but roles must be planned.",
+    "Provide a school app with students, teachers, roles, and contradictory permissions for parents.",
+    "Build a dashboard with billing, contacts, and a vague premium plan with no workflows.",
+    "Create a system for SaaS and banking mixed into one prompt with multiple access levels.",
+    "Design an inventory platform mentioning checkout, delivery, and accounting in the same line.",
+    "Develop a management tool that says login, reports, and permissions without saying user type.",
+    "Build a hospital app that includes patient records and payments but ignores staff roles.",
+    "Create a platform with only a vague request: flexible application with dashboards, security, and analytics."
+  ]
+}
